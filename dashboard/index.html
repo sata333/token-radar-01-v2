@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v2 — Pre-Token Launch Radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-inner">
+    <div>
+      <div class="kicker">MAKE.FUN BOUNTY · TOKEN-RADAR-01 · ENTRY V2</div>
+      <h1>Token Radar <span class="v2">v2</span></h1>
+      <p class="tagline">Every pre-token protocol in the sealed DefiLlama snapshot, ranked by risk-adjusted expected launch value — a fitted model, blind-tested twice, with a costed farm plan for every row.</p>
+    </div>
+    <div class="mast-meta" id="mastMeta"></div>
+  </div>
+  <nav class="tabs">
+    <button id="tabBoard" class="tab active" type="button">Board</button>
+    <button id="tabAudit" class="tab" type="button">Audit &amp; Method</button>
+    <span class="tab-note">Click any row for the protocol detail: model breakdown, peers and the full farm plan.</span>
+  </nav>
+</header>
+
+<main>
+  <!-- BOARD VIEW -->
+  <section id="viewBoard">
+    <div class="strip" id="integrityStrip"></div>
+    <div class="ladder" id="evidenceLadder"></div>
+
+    <div class="controls">
+      <div class="lane-tabs" id="laneTabs">
+        <button type="button" data-lane="all" class="lane active">All lanes</button>
+        <button type="button" data-lane="farmable" class="lane">Farmable Watchlist</button>
+        <button type="button" data-lane="monitor" class="lane">Monitor</button>
+      </div>
+      <input id="q" type="search" placeholder="Search name or slug…" aria-label="Search">
+      <select id="fCat" aria-label="Category"></select>
+      <select id="fChain" aria-label="Chain"></select>
+      <label class="check"><input id="fPos" type="checkbox"> Net $/hr &gt; 0 only</label>
+      <label class="sortlab">Sort
+        <select id="fSort">
+          <option value="rank">Rank (risk-adj. EV)</option>
+          <option value="fdv">Implied FDV mid</option>
+          <option value="p12">P(token ≤ 12m)</option>
+          <option value="nethr">Net $/hr</option>
+          <option value="tvl">TVL</option>
+          <option value="spread">Ensemble spread</option>
+        </select>
+      </label>
+      <span class="count" id="rowCount"></span>
+    </div>
+
+    <div class="tablewrap">
+      <table id="board">
+        <thead><tr>
+          <th class="num">#</th><th>Protocol</th><th>Category</th><th class="num">TVL</th>
+          <th>Implied FDV mid · [low – high] band</th><th class="num">P(≤12m)</th>
+          <th class="num">Risk-adj. EV</th><th class="num">Spread</th><th class="num">Net $/hr</th><th>Farm plan</th>
+        </tr></thead>
+        <tbody id="boardBody"></tbody>
+      </table>
+    </div>
+    <p class="footnote" id="boardFoot"></p>
+  </section>
+
+  <!-- DETAIL VIEW -->
+  <section id="viewDetail" hidden>
+    <button id="backBtn" class="back" type="button">← Back to the board</button>
+    <div id="detailBody"></div>
+  </section>
+
+  <!-- AUDIT VIEW -->
+  <section id="viewAudit" hidden>
+    <div id="auditBody"></div>
+  </section>
+</main>
+
+<footer class="colophon" id="colophon"></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
