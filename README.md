@@ -1,8 +1,8 @@
 # Token Radar v2 — a fitted, dual-blind-tested token launch radar
 
-![Competition](https://make.fun/badge/token-radar-01.svg)
-![Rank](https://make.fun/badge/token-radar-01/sata333/token-radar-01/rank.svg)
-![Reward](https://make.fun/badge/token-radar-01/sata333/token-radar-01/reward.svg)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/sata333/token-radar-01-v2/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/sata333/token-radar-01-v2/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Every pre-token protocol in the sealed DefiLlama snapshot, ranked by **risk-adjusted
 expected launch value**, each with a costed farm plan. The value model is a regression
